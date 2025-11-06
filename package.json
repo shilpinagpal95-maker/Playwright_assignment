@@ -1,0 +1,15 @@
+{
+  "name": "playwright-login-10-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report:html": "npx playwright show-report",
+    "allure:generate": "allure generate allure-results --clean || true",
+    "allure:open": "allure open || true"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2",
+    "allure-playwright": "^2.0.0"
+  }
+}
